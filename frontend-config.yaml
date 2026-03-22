@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-html
+data:
+  index.html: |
+    <html>
+    <body>
+        <h1>This project is developed by Ajay - K8s Edition</h1>
+        <p>Managed via Kubernetes ConfigMap</p>
+    </body>
+    </html>

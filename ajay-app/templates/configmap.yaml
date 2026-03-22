@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  # Release name use karne se multiple deployments mein clash nahi hota
+  name: {{ .Release.Name }}-html-config
+data:
+  index.html: |
+    <html>
+    <body>
+        <h1>{{ .Values.headerText }}</h1>
+        <p>Managed via Helm Chart for SaaS Delivery</p>
+    </body>
+    </html>
